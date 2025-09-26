@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineLux - Filmes em Cartaz</title>
+    <style>
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --cor-principal: #0a0a0a;
+            --cor-secundaria: #960303;
+            --cor-texto: #f0f0f0;
+            --cor-texto-destaque: #ffffff;
+        }
+        
+        body {
+            font-family: 'Roboto', sans-serif;
+            background-color: var(--cor-principal);
+            color: var(--cor-texto);
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: var(--cor-secundaria);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 5px solid #8f0000;
+        }
+
+        header h1 {
+            color: var(--cor-texto-destaque);
+            font-size: 2.5em;
+        }
+
+        nav {
+            background-color: #1a1a1a;
+            padding: 10px;
+            border-bottom: 2px solid var(--cor-secundaria);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        nav a {
+            color: var(--cor-texto);
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+
+        nav a:hover, nav a:focus {
+            color: var(--cor-secundaria);
+        }
+
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        h2 {
+            color: var(--cor-secundaria);
+            text-align: center;
+            margin-bottom: 20px;
+            font-size: 2em;
+        }
+
+        section.filmes-em-cartaz {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        article.filme {
+            background-color: #1a1a1a;
+            border: 2px solid var(--cor-secundaria);
+            border-radius: 8px;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 15px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+
+        article.filme:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(204, 0, 0, 0.4);
+        }
+
+        .filme img {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-bottom: 2px solid var(--cor-secundaria);
+        }
+
+        .filme h3 {
+            color: var(--cor-texto-destaque);
+            font-size: 1.5em;
+            margin: 15px 0 10px;
+        }
+
+        .filme p {
+            font-size: 0.9em;
+            color: #ccc;
+            padding: 0 15px;
+        }
+
+        footer {
+            background-color: var(--cor-secundaria);
+            text-align: center;
+            padding: 20px;
+            margin-top: 30px;
+        }
+        
+        footer p {
+            color: var(--cor-texto-destaque);
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>CineLux</h1>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">HOME</a></li>
+             <li><a href="sobre.html">SOBRE NÓS</a></li>
+            <li><a href="avaliar.html">AVALIAR</a></li>
+            <li><a href="contato.html">CADASTRE-SE</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2>Filmes em Cartaz</h2>
+        
+        <section class="filmes em cartaz">
+            
+            <article class="filme">
+                <img src="Imagem/WhatsApp Image 2025-09-24 at 20.58.14.jpeg" alt="">
+                <h3>Invocação do Mal 4: O Último Ritual</h3>
+                <p>Invocação do Mal 4: O Último Rital traz mais um capítulo emocionante do icônico universo cinematográfico de Invocação 
+                    do Mal, baseado em fatos reais. Vera Farmiga e Patrick Wilson retornam como Lorraine e Ed Warren em uma adição poderosa 
+                    e arrepiante à franquia de sucesso de bilheteria global</p>
+            </article>
+            
+            <article class="filme">
+                <img src="Imagem/WhatsApp Image 2025-09-24 at 20.59.02.jpeg" alt="">
+                <h3>Demon Slayer: Castelo Infinito</h3>
+                <p>Para se vingar do assassinato de sua família e curar sua irmã, Tanjiro Kamado se torna um caçador de demônios. Após lutar 
+                    ao lado de seus companheiros e dos mais poderosos espadachins da organização, os Hashira, ele e os demais caçadores são 
+                    levados para uma dimensão misteriosa pelo líder dos demônios, Muzan Kibutsuji, para um confronto final.</p>
+            </article>
+            
+            <article class="filme">
+                <img src="Imagem/WhatsApp Image 2025-09-24 at 20.59.45.jpeg" alt="">
+                <h3>Animais perigosos</h3>
+                <p>No terror ANIMAIS PERIGOSOS, a vida da surfista Zephyr se transforma em um pesadelo quando ela é sequestrada por Tucker, 
+                    um serial killer obcecado por tubarões. Mantida em cativeiro em um barco com outra jovem vítima, Zephyr é forçada a 
+                    testemunhar horrores inimagináveis, enquanto Tucker usa os tubarões para matar suas vítimas e grava cada ataque brutal. 
+                    Agora, ela precisa lutar pela própria vida e contra o tempo, antes de se tornar parte do "espetáculo" macabro de Tucker.</p>
+            </article>
+            
+            <article class="filme">
+                <img src="Imagem/WhatsApp Image 2025-09-24 at 21.04.52.jpeg" alt="">
+                <h3>O rei da feira</h3>
+                <p>Quando um feirante é misteriosamente assassinado, entra em cena Monarca (Leandro Hassum), um detetive nada convencional, 
+                    que mistura seu faro investigativo com dons paranormais... e um certo talento para se meter em confusão. Ao lado do espírito 
+                    tagarela da própria vítima, o Bode, ele vai encarar uma investigação cheia de barracos, fofocas e revelações no meio da feira 
+                    mais agitada do Brasil.</p>
+            </article>
+
+        </section>
+    </main>
+
+    <footer>
+                <p>Whatsap: (19) 9999-9999</p>
+                <p>Email: Cinelux@gmail.com</p>
+                <p>Endereço: Rua Alegre - 193 - Parque da Imprensa - Mogi Mirim</p>
+                <p>© 2025 CINELUX</p>
+    </footer>
+
+</body>
+</html>
